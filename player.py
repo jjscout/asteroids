@@ -50,7 +50,7 @@ class Player(CircleShape):
             self.move(dt)
         if keys[pygame.K_SPACE]:
             self.shoot()
-        
+
         self.cooldown_timer -= dt
 
     def move(self, dt):
